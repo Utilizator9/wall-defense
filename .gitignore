@@ -1,0 +1,13 @@
+# локальные черновики и инструменты
+*.bak
+*.tmp
+scratch/
+js*.js
+*.log
+
+# редакторы / ОС
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
